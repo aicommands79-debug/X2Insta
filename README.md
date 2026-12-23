@@ -1,42 +1,25 @@
 # X2Insta
 
-X gönderilerinin metnini, yazarını, varsa alıntısını ve medyasını Instagram’da paylaşılabilecek dikey bir videoya dönüştüren Android uygulaması.
-
-## İndir ve kur
-
-1. [En son sürümü aç](https://github.com/aicommands79-debug/X2Insta/releases/latest) ve **X2Insta-1.0.0.apk** dosyasını indir.
-2. İndirdiğin APK’yı telefonunda aç. Android isterse kullandığın tarayıcı veya dosya yöneticisi için uygulama yükleme iznini etkinleştir.
-3. X2Insta’yı aç. Android 8.0 veya üzeri gerekir.
-
-Bu sürüm test imzasıyla hazırlanmıştır. Daha sonra farklı bir anahtarla imzalanan sürüme geçerken mevcut uygulamayı kaldırmak gerekebilir.
+Android 8 ve üzeri için X gönderilerini dikey MP4 videolara dönüştürür. Uygulama Türkçedir.
 
 ## Kullanım
 
-1. X’te herkese açık bir gönderiyi aç. Paylaş menüsünden **X2Insta** seçeneğine dokun.
-2. Alternatif olarak gönderinin bağlantısını kopyala. Uygulamada **Link yapıştır** seçeneğine dokun.
-3. Önizlemeden siyah, koyu veya açık temayı seç.
-4. **Instagram Story’ye gönder** veya **Instagram DM ile gönder** seçeneğine dokun. Video hazırlanırken uygulamayı açık tut.
-5. Instagram’da uygun paylaşım hedefini seç ve gönderimi tamamla.
+1. X’te herkese açık gönderinin paylaşım menüsünden X2Insta’yı seç. Hızlı menüden Mesajlar, Akış, Hikâyeler veya Reels’i seç. **Sadece bir kere** tek seferliktir. **Her zaman** seçtiğin hedefi sonraki paylaşımlarda otomatik açar. Instagram’da son onayı sen verirsin.
+   Hızlı paylaşım siyah temayı kullanır. Hikâyeler ilk 60 saniyeyi, diğer hedefler tam videoyu alır. Hedef desteklenmezse Instagram menüsü açılır. Tercihi kaldırmak için X2Insta’yı açıp **? → Hızlı seçimi sıfırla** yolunu izle.
+   Düzenleme için **Önizle ve düzenle** seçeneğini kullan veya uygulamaya bağlantıyı yapıştır.
+2. Siyah, Koyu veya Açık temayı seç. Süre düğmeleri sessiz önizlemenin tam videoyu veya ilk 60 saniyeyi göstermesini sağlar.
+3. **Story** ilk 60 saniyeyi, **DM** tam videoyu hazırlar. Video yoksa metin veya fotoğraf 5 saniye gösterilir. Oluşturma sırasında uygulamayı açık tut.
+4. Instagram’da Hikâyeler’i veya Mesajlar’ı seçip paylaşımı onayla. Instagram yüklü değilse Android paylaşım sayfası açılır.
 
-Story için uzun videonun ilk 60 saniyesi kullanılır. DM için videonun tamamı hazırlanır. Fotoğraf ve metin gönderileri 5 saniyelik video olarak oluşturulur. Ana gönderide video yoksa alıntıdaki video kullanılır. Önizlemedeki süre seçimi, gösterilen videonun uzunluğunu değiştirir.
+Instagram sürümüne göre hedefler değişebilir. Bu pakette Meta App ID yoktur. Uygulama Instagram oturumu, şifre veya alıcı istemez. Geçerli bir Meta uygulama kimliğiyle yeniden derlendiğinde Story işlemi doğrudan hikâye düzenleyicisini açmayı dener.
 
-Instagram yüklü değilse Android paylaşım menüsü açılır. Instagram’ın sürümüne göre kullanılabilir hedefler değişebilir.
+## Veriler ve sınırlar
 
-## Sorun giderme
+- Uygulama yalnızca INTERNET iznini ister. Panoyu sadece yapıştırma düğmesine dokunulduğunda okur.
+- t.co kısa bağlantılarını çözer. Gönderi kimliğini herkese açık FxTwitter hizmetine iletir. Avatarlar ve medya X’in medya sunucularından indirilir. [FxTwitter API](https://github.com/FixTweet/FxTwitter/wiki/API) erişimi veya yanıt yapısı değişirse içe aktarma etkilenebilir. Korumalı veya silinmiş gönderiler desteklenmez.
+- Ana gönderide MP4 yoksa alıntıdaki MP4’ü seçer. Birden fazla video varsa uygun en yüksek bit hızlı tek MP4 kullanılır. Video yoksa aynı gönderiden en fazla dört fotoğraf yerleştirilir. Tek video için indirme sınırı 1 GiB, her resim için 24 MiB.
+- 1080×1920 kartta alıntı en fazla dört satırdır. Olağanüstü uzun ana metin alana sığmadığında üç noktayla kısalır ve önizlemede uyarı çıkar. İndirilemeyen avatar yerine baş harf görünür.
+- Media3 Transformer cihazın kodeklerini kullanır. H.264 video ve kaynakta ses varsa AAC ses hedeflenir. Kodlama süresi ve donanım desteği telefona bağlıdır.
+- Sadece seçilen çıktı için geçici okuma izni verilir. İndirmeler ve videolar uygulamanın özel önbelleğinde kalır. 24 saati aşan dosyalar bir sonraki açılışta silinir. Kendi paylaşma hakkın olan içerikleri kullan.
 
-- **Gönderi alınamıyor** — Bağlantının geçerli ve gönderinin herkese açık olduğunu kontrol et. Gizli veya silinmiş gönderiler açılamaz. İnternet bağlantını kontrol edip tekrar dene.
-- **Video hazırlanamıyor** — Telefonda yeterli boş alan olduğundan emin ol ve tekrar dene. İşlem süresi telefonun video işleme kapasitesine bağlıdır.
-- **Instagram açılmıyor** — Instagram’ın yüklü olduğunu kontrol et. Yüklü değilse sistem paylaşım menüsünden uygun bir uygulama seç.
-- **Metin kısaldı** — Çok uzun metinler video alanına sığması için kısaltılabilir. Bu durumda önizlemede uyarı gösterilir.
 
-## Gizlilik ve içerik
-
-Uygulama yalnızca internet izni ister. Panoyu yalnızca **Link yapıştır** seçildiğinde okur. Gönderi kimliği, içeriği almak için üçüncü taraf FxTwitter hizmetine iletilir. Medya X’in sunucularından indirilir ve telefonda işlenir. 24 saatten eski geçici dosyalar uygulama bir sonraki kez açıldığında temizlenir.
-
-Yalnızca paylaşma hakkına sahip olduğun içerikleri kullan. X2Insta, X veya Instagram’ın resmî uygulaması değildir.
-
-## Haklar
-
-© 2026 X2Insta. Tüm hakları saklıdır.
-
-Uygulamanın kaynak kodu bu depoda yayımlanmamaktadır. Bu bildirim, uygulamada kullanılan üçüncü taraf bileşenlerin kendi lisanslarını değiştirmez.
