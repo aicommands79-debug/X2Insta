@@ -1,12 +1,12 @@
-# X2Insta 1.2.4
+# X2Insta 1.2.5
 
 X’teki bir gönderiyi metni, yazarı, varsa alıntısı ve medyasıyla birlikte tek bir dikey MP4 videoya dönüştür. Videoyu **Instagram, WhatsApp veya TikTok** üzerinden paylaş.
 
-[**Android için APK’yı indir**](https://github.com/aicommands79-debug/X2Insta/releases/download/v1.2.4/X2Insta-1.2.4.apk) · [Sürüm geçmişi](https://github.com/aicommands79-debug/X2Insta/releases)
+[**Android için APK’yı indir**](https://github.com/aicommands79-debug/X2Insta/releases/download/v1.2.5/X2Insta-1.2.5.apk) · [Sürüm geçmişi](https://github.com/aicommands79-debug/X2Insta/releases)
 
 ## Kurulum
 
-Android 8.0 veya üzeri gerekir. Telefonunda **X2Insta-1.2.4.apk** dosyasını açıp kurulumu onayla. Android izin isterse dosyayı açtığın uygulamaya yükleme izni ver. Önceki X2Insta sürümün yüklüyse **Güncelle** seçeneğini kullan. Bu APK test imzasıyla hazırlanmıştır.
+Android 8.0 veya üzeri gerekir. Telefonunda **X2Insta-1.2.5.apk** dosyasını açıp kurulumu onayla. Android izin isterse dosyayı açtığın uygulamaya yükleme izni ver. Önceki X2Insta sürümün yüklüyse **Güncelle** seçeneğini kullan. Bu APK test imzasıyla hazırlanmıştır.
 
 ## X’ten hızlı paylaşım
 
@@ -25,9 +25,9 @@ Hızlı paylaşım siyah temayı kullanır. **Her zaman** seçimini kaldırmak i
 
 ## Önizleme ve paylaşım istasyonu
 
-Hızlı menüde **Önizle ve düzenle** seçeneğine dokun veya uygulamada bağlantıyı yapıştır. İlk ekranda Siyah, Koyu ve Açık çıktı temalarından birini seç. **Tam video** veya **60 sn kırp** seçimini yap. **Paylaşım ekranına ilerle** düğmesi MP4 dosyasını hazırlar.
+Hızlı menüde **Önizle ve düzenle** seçeneğine dokun veya uygulamada bağlantıyı yapıştır. İlk ekranda Siyah, Koyu ve Açık çıktı temalarından birini seç. **Tam video** veya **60 sn kırp** seçimini yap. **Devam** düğmesi MP4 dosyasını hazırlar.
 
-İkinci ekranda Instagram Story, Instagram DM, WhatsApp veya TikTok kartını seç. WhatsApp ve TikTok için paylaşım türünü seçebilirsin. **Galeriye kaydet** düğmesiyle dosyayı seçtiğin konuma kaydet veya **Diğer uygulamalar** ile Android paylaşım menüsünü aç. Önizleme düğmesiyle tema ve süre ayarlarına dönebilirsin.
+İkinci ekranda Instagram Story kartını veya DM, WhatsApp, TikTok ve Kaydet ikonlarından birini seç. WhatsApp ve TikTok için paylaşım türünü seçebilirsin. **Galeriye kaydet** düğmesiyle dosyayı seçtiğin konuma kaydet veya **Diğer uygulamalar** ile Android paylaşım menüsünü aç. Önizleme düğmesiyle tema ve süre ayarlarına dönebilirsin.
 
 Seçilen süre hazırlanan dosyaya uygulanır ve bütün hedeflerde aynı dosya paylaşılır. TikTok ve WhatsApp'ta hikâye veya durum seçimini ilgili uygulamada tamamla.
 ## Sık sorulanlar
@@ -52,5 +52,6 @@ Yanıt gönderilerinde ana video varsa üst gönderiden alınır. Üst gönderi 
 
 
 Yanıtta görsel ve ana gönderide video varsa her ikisi aynı videoda gösterilir.
+
 
 
