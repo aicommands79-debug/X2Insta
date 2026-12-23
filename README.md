@@ -1,17 +1,17 @@
-# X2Insta 1.2.0
+# X2Insta 1.2.1
 
 X’teki bir gönderiyi metni, yazarı, varsa alıntısı ve medyasıyla birlikte tek bir dikey MP4 videoya dönüştür. Videoyu **Instagram, WhatsApp veya TikTok** üzerinden paylaş.
 
-[**Android için APK’yı indir**](https://github.com/aicommands79-debug/X2Insta/releases/download/v1.2.0/X2Insta-1.2.0.apk) · [Sürüm geçmişi](https://github.com/aicommands79-debug/X2Insta/releases)
+[**Android için APK’yı indir**](https://github.com/aicommands79-debug/X2Insta/releases/download/v1.2.1/X2Insta-1.2.1.apk) · [Sürüm geçmişi](https://github.com/aicommands79-debug/X2Insta/releases)
 
 ## Kurulum
 
-Android 8.0 veya üzeri gerekir. Telefonunda **X2Insta-1.2.0.apk** dosyasını açıp kurulumu onayla. Android izin isterse dosyayı açtığın uygulamaya yükleme izni ver. Önceki X2Insta sürümün yüklüyse **Güncelle** seçeneğini kullan. Bu APK test imzasıyla hazırlanmıştır.
+Android 8.0 veya üzeri gerekir. Telefonunda **X2Insta-1.2.1.apk** dosyasını açıp kurulumu onayla. Android izin isterse dosyayı açtığın uygulamaya yükleme izni ver. Önceki X2Insta sürümün yüklüyse **Güncelle** seçeneğini kullan. Bu APK test imzasıyla hazırlanmıştır.
 
 ## X’ten hızlı paylaşım
 
 1. Herkese açık bir X gönderisinde **Paylaş** menüsünü açıp **X2Insta**’yı seç.
-2. Listeden hedefi seç. **Sadece bir kere** bu paylaşım için geçerlidir. **Her zaman** sonraki paylaşımlarda aynı hedefi açar.
+2. Önce uygulamayı, ardından paylaşım türünü seç. **Sadece bir kere** bu paylaşım için geçerlidir. **Her zaman** sonraki paylaşımlarda aynı hedefi açar.
 3. Video hazırlanırken pencereyi açık tut. Son adımı seçtiğin uygulamada tamamla.
 
 | Hedef | Hazırlanan video | Son adım |
@@ -43,3 +43,6 @@ X2Insta yalnızca internet izni ister. Panoyu **Link yapıştır**’a dokunduğ
 Yalnızca paylaşma hakkına sahip olduğun içerikleri kullan. X2Insta bağımsız bir uygulamadır.
 
 © 2026 X2Insta. **Tüm hakları saklıdır.** Üçüncü taraf bileşenlerin kendi lisansları geçerlidir.
+
+TikTok ve WhatsApp hedef seçimi, ilgili uygulamanın paylaşım ekranında tamamlanır. Hikâye ve Durum seçenekleri sürüme göre değişebilir.
+
