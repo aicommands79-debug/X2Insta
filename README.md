@@ -1,8 +1,8 @@
-# X2Insta 1.3.1
+# X2Insta 1.4.0
 
 X gönderilerini ve herkese açık YouTube videolarını, Shorts, Instagram Reels ve TikTok videolarını dikey MP4 olarak hazırla. Başlık veya açıklama ve hesap bilgisi varsa karta eklenir.
 
-[**ARM64 APK indir**](https://github.com/aicommands79-debug/X2Insta/releases/download/v1.3.1/X2Insta-1.3.1-arm64.apk) · [**Evrensel APK indir**](https://github.com/aicommands79-debug/X2Insta/releases/download/v1.3.1/X2Insta-1.3.1.apk) · [Sürümler](https://github.com/aicommands79-debug/X2Insta/releases)
+[**ARM64 APK indir**](https://github.com/aicommands79-debug/X2Insta/releases/download/v1.4.0/X2Insta-1.4.0-arm64.apk) · [**Evrensel APK indir**](https://github.com/aicommands79-debug/X2Insta/releases/download/v1.4.0/X2Insta-1.4.0.apk) · [Sürümler](https://github.com/aicommands79-debug/X2Insta/releases)
 
 ## Kurulum ve kullanım
 
@@ -12,6 +12,16 @@ Android 8 veya üzeri gerekir. ARM64 telefonlarda küçük APK’yı, diğer cih
 2. Hızlı paylaşımda önce uygulamayı, ardından hedefi seç. **Her zaman** tercihini ana ekrandaki **?** menüsünden sıfırlayabilirsin.
 3. Düzenlemek için **Önizle ve düzenle** seçeneğini kullan. Temayı ve süreyi seçip **Devam**’a dokun.
 4. Instagram, WhatsApp, TikTok veya başka bir uygulama seç. Gönderimi açılan uygulamada tamamla ya da videoyu telefona kaydet.
+
+## Metin çevirisi
+
+X2Insta gönderinin ve varsa alıntının dilini ayrı ayrı algılar. Varsayılan hedef telefonunun dilidir. Bu dil desteklenmiyorsa Türkçe seçilir.
+
+- **Önizle ve düzenle** ekranında **Metin dili** bölümünden **Orijinal** seçeneğine veya dil adına dokun. Otomatik algılama yanılırsa kaynak dili elle seç.
+- **Uygula** ile kartı kontrol et. **Devam** ile ekranda gördüğün metni videoya işle.
+- **Hızlı paylaşımda da varsayılan yap** seçeneği hedef dili sonraki gönderiler için kaydeder. Ana ekranda **? → Varsayılan dil** ile değiştirebilirsin.
+
+İlk kullanımda dil paketi indirmek için internet gerekir. Google ML Kit çeviriyi cihazda yapar. Video sesi ve görüntüye gömülü yazılar çevrilmez. Çeviri yapılamazsa orijinal metni kullanabilir veya yeniden deneyebilirsin.
 
 ## Erişim ve gizlilik
 
