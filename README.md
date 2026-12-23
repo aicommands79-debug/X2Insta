@@ -1,12 +1,12 @@
-# X2Insta 1.2.1
+# X2Insta 1.2.2
 
 X’teki bir gönderiyi metni, yazarı, varsa alıntısı ve medyasıyla birlikte tek bir dikey MP4 videoya dönüştür. Videoyu **Instagram, WhatsApp veya TikTok** üzerinden paylaş.
 
-[**Android için APK’yı indir**](https://github.com/aicommands79-debug/X2Insta/releases/download/v1.2.1/X2Insta-1.2.1.apk) · [Sürüm geçmişi](https://github.com/aicommands79-debug/X2Insta/releases)
+[**Android için APK’yı indir**](https://github.com/aicommands79-debug/X2Insta/releases/download/v1.2.2/X2Insta-1.2.2.apk) · [Sürüm geçmişi](https://github.com/aicommands79-debug/X2Insta/releases)
 
 ## Kurulum
 
-Android 8.0 veya üzeri gerekir. Telefonunda **X2Insta-1.2.1.apk** dosyasını açıp kurulumu onayla. Android izin isterse dosyayı açtığın uygulamaya yükleme izni ver. Önceki X2Insta sürümün yüklüyse **Güncelle** seçeneğini kullan. Bu APK test imzasıyla hazırlanmıştır.
+Android 8.0 veya üzeri gerekir. Telefonunda **X2Insta-1.2.2.apk** dosyasını açıp kurulumu onayla. Android izin isterse dosyayı açtığın uygulamaya yükleme izni ver. Önceki X2Insta sürümün yüklüyse **Güncelle** seçeneğini kullan. Bu APK test imzasıyla hazırlanmıştır.
 
 ## X’ten hızlı paylaşım
 
@@ -45,4 +45,7 @@ Yalnızca paylaşma hakkına sahip olduğun içerikleri kullan. X2Insta bağıms
 © 2026 X2Insta. **Tüm hakları saklıdır.** Üçüncü taraf bileşenlerin kendi lisansları geçerlidir.
 
 TikTok ve WhatsApp hedef seçimi, ilgili uygulamanın paylaşım ekranında tamamlanır. Hikâye ve Durum seçenekleri sürüme göre değişebilir.
+
+
+Yanıt gönderilerinde ana video varsa üst gönderiden alınır. Üst gönderi herkese açık ve erişilebilir olmalıdır.
 
