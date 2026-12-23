@@ -1,57 +1,23 @@
-# X2Insta 1.2.5
+# X2Insta 1.3.0
 
-X’teki bir gönderiyi metni, yazarı, varsa alıntısı ve medyasıyla birlikte tek bir dikey MP4 videoya dönüştür. Videoyu **Instagram, WhatsApp veya TikTok** üzerinden paylaş.
+X gönderilerini ve herkese açık YouTube videolarını, Shorts, Instagram Reels ve TikTok videolarını dikey MP4 olarak hazırla. Başlık veya açıklama ve hesap bilgisi varsa karta eklenir.
 
-[**Android için APK’yı indir**](https://github.com/aicommands79-debug/X2Insta/releases/download/v1.2.5/X2Insta-1.2.5.apk) · [Sürüm geçmişi](https://github.com/aicommands79-debug/X2Insta/releases)
+[**ARM64 APK indir**](https://github.com/aicommands79-debug/X2Insta/releases/download/v1.3.0/X2Insta-1.3.0-arm64.apk) · [**Evrensel APK indir**](https://github.com/aicommands79-debug/X2Insta/releases/download/v1.3.0/X2Insta-1.3.0.apk) · [Sürümler](https://github.com/aicommands79-debug/X2Insta/releases)
 
-## Kurulum
+## Kurulum ve kullanım
 
-Android 8.0 veya üzeri gerekir. Telefonunda **X2Insta-1.2.5.apk** dosyasını açıp kurulumu onayla. Android izin isterse dosyayı açtığın uygulamaya yükleme izni ver. Önceki X2Insta sürümün yüklüyse **Güncelle** seçeneğini kullan. Bu APK test imzasıyla hazırlanmıştır.
+Android 8 veya üzeri gerekir. ARM64 telefonlarda küçük APK’yı, diğer cihazlarda evrensel APK’yı kullan. İki paket de test imzalıdır.
 
-## X’ten hızlı paylaşım
+1. Kaynak uygulamada **Paylaş → X2Insta** yolunu izle veya bağlantıyı kopyalayıp X2Insta’da **Panodan bağlantıyı yapıştır** seçeneğine dokun.
+2. Hızlı paylaşımda önce uygulamayı, ardından hedefi seç. **Her zaman** tercihini ana ekrandaki **?** menüsünden sıfırlayabilirsin.
+3. Düzenlemek için **Önizle ve düzenle** seçeneğini kullan. Temayı ve süreyi seçip **Devam**’a dokun.
+4. Instagram, WhatsApp, TikTok veya başka bir uygulama seç. Gönderimi açılan uygulamada tamamla ya da videoyu telefona kaydet.
 
-1. Herkese açık bir X gönderisinde **Paylaş** menüsünü açıp **X2Insta**’yı seç.
-2. Önce uygulamayı, ardından paylaşım türünü seç. **Sadece bir kere** bu paylaşım için geçerlidir. **Her zaman** sonraki paylaşımlarda aynı hedefi açar.
-3. Video hazırlanırken pencereyi açık tut. Son adımı seçtiğin uygulamada tamamla.
+## Erişim ve gizlilik
 
-| Hedef | Hazırlanan video | Son adım |
-| --- | --- | --- |
-| Instagram Hikâyeler | İlk 60 saniye | Hikâyeyi düzenle ve paylaş. |
-| Instagram Mesajlar, Akış veya Reels | Tam video | Alıcıyı veya paylaşım ayarlarını seç. |
-| WhatsApp | Tam video | Kişiyi veya grubu seçip gönderimi onayla. |
-| TikTok | Tam video | Videoyu düzenle ve yayın ayarlarını seç. |
+X gönderi kimliği FxTwitter’a iletilir. Diğer videolar yt-dlp ile ilgili platformdan alınır. Video telefonda işlenir. Yalnızca paylaşma iznin olan içerikleri kullan.
 
-Hızlı paylaşım siyah temayı kullanır. **Her zaman** seçimini kaldırmak için X2Insta’yı açıp sağ üstteki **?** simgesine dokun ve **Hızlı seçimi sıfırla**’yı seç.
-
-## Önizleme ve paylaşım istasyonu
-
-Hızlı menüde **Önizle ve düzenle** seçeneğine dokun veya uygulamada bağlantıyı yapıştır. İlk ekranda Siyah, Koyu ve Açık çıktı temalarından birini seç. **Tam video** veya **60 sn kırp** seçimini yap. **Devam** düğmesi MP4 dosyasını hazırlar.
-
-İkinci ekranda Instagram Story kartını veya DM, WhatsApp, TikTok ve Kaydet ikonlarından birini seç. WhatsApp ve TikTok için paylaşım türünü seçebilirsin. **Galeriye kaydet** düğmesiyle dosyayı seçtiğin konuma kaydet veya **Diğer uygulamalar** ile Android paylaşım menüsünü aç. Önizleme düğmesiyle tema ve süre ayarlarına dönebilirsin.
-
-Seçilen süre hazırlanan dosyaya uygulanır ve bütün hedeflerde aynı dosya paylaşılır. TikTok ve WhatsApp'ta hikâye veya durum seçimini ilgili uygulamada tamamla.
-## Sık sorulanlar
-
-- **Gönderi açılmıyor.** Bağlantıyı ve internet erişimini kontrol et. Gizli veya silinmiş gönderiler desteklenmez.
-- **Gönderide video yok.** X2Insta önce alıntıdaki videoyu arar. Video bulamazsa metin veya fotoğraflardan 5 saniyelik video hazırlar.
-- **Metnin tamamı görünmüyor.** Alıntı en fazla dört satırdır. Çok uzun ana metin kısaltıldığında önizlemede uyarı görünür.
-- **Video hedef uygulamada açılmıyor.** Uygulama sürümüne göre kabul edilen dosya boyutu, süre ve paylaşım seçenekleri değişebilir. X2Insta’ya dönüp başka bir hedef seçebilirsin.
-
-## Gizlilik
-
-X2Insta yalnızca internet izni ister. Panoyu **Link yapıştır**’a dokunduğunda okur. Gönderi kimliği, herkese açık içeriği almak için FxTwitter’a iletilir. Medya X’ten indirilir. Video telefonda hazırlanır ve seçilen hedefe dosya için geçici okuma izni verilir. 24 saatten eski önbellek dosyaları sonraki açılışta temizlenir.
-
-Yalnızca paylaşma hakkına sahip olduğun içerikleri kullan. X2Insta bağımsız bir uygulamadır.
+Yeni kaynaklar video bağlantıları içindir. Özel, giriş gerektiren veya bölgesel olarak kısıtlanmış içerikler ve canlı yayınlar desteklenmez. Platform değişiklikleri indirmeyi etkileyebilir. Birden fazla videolu gönderilerde ilk öğe denenir. X’teki metin ve fotoğraf gönderileri 5 saniyelik videoya dönüştürülebilir.
 
 © 2026 X2Insta. **Tüm hakları saklıdır.** Üçüncü taraf bileşenlerin kendi lisansları geçerlidir.
-
-TikTok ve WhatsApp hedef seçimi, ilgili uygulamanın paylaşım ekranında tamamlanır. Hikâye ve Durum seçenekleri sürüme göre değişebilir.
-
-
-Yanıt gönderilerinde ana video varsa üst gönderiden alınır. Üst gönderi herkese açık ve erişilebilir olmalıdır.
-
-
-Yanıtta görsel ve ana gönderide video varsa her ikisi aynı videoda gösterilir.
-
-
 
