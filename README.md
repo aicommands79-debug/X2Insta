@@ -1,25 +1,45 @@
-# X2Insta
+# X2Insta 1.2.0
 
-Android 8 ve üzeri için X gönderilerini dikey MP4 videolara dönüştürür. Uygulama Türkçedir.
+X’teki bir gönderiyi metni, yazarı, varsa alıntısı ve medyasıyla birlikte tek bir dikey MP4 videoya dönüştür. Videoyu **Instagram, WhatsApp veya TikTok** üzerinden paylaş.
 
-## Kullanım
+[**Android için APK’yı indir**](https://github.com/aicommands79-debug/X2Insta/releases/download/v1.2.0/X2Insta-1.2.0.apk) · [Sürüm geçmişi](https://github.com/aicommands79-debug/X2Insta/releases)
 
-1. X’te herkese açık gönderinin paylaşım menüsünden X2Insta’yı seç. Hızlı menüden Mesajlar, Akış, Hikâyeler veya Reels’i seç. **Sadece bir kere** tek seferliktir. **Her zaman** seçtiğin hedefi sonraki paylaşımlarda otomatik açar. Instagram’da son onayı sen verirsin.
-   Hızlı paylaşım siyah temayı kullanır. Hikâyeler ilk 60 saniyeyi, diğer hedefler tam videoyu alır. Hedef desteklenmezse Instagram menüsü açılır. Tercihi kaldırmak için X2Insta’yı açıp **? → Hızlı seçimi sıfırla** yolunu izle.
-   Düzenleme için **Önizle ve düzenle** seçeneğini kullan veya uygulamaya bağlantıyı yapıştır.
-2. Siyah, Koyu veya Açık temayı seç. Süre düğmeleri sessiz önizlemenin tam videoyu veya ilk 60 saniyeyi göstermesini sağlar.
-3. **Story** ilk 60 saniyeyi, **DM** tam videoyu hazırlar. Video yoksa metin veya fotoğraf 5 saniye gösterilir. Oluşturma sırasında uygulamayı açık tut.
-4. Instagram’da Hikâyeler’i veya Mesajlar’ı seçip paylaşımı onayla. Instagram yüklü değilse Android paylaşım sayfası açılır.
+## Kurulum
 
-Instagram sürümüne göre hedefler değişebilir. Bu pakette Meta App ID yoktur. Uygulama Instagram oturumu, şifre veya alıcı istemez. Geçerli bir Meta uygulama kimliğiyle yeniden derlendiğinde Story işlemi doğrudan hikâye düzenleyicisini açmayı dener.
+Android 8.0 veya üzeri gerekir. Telefonunda **X2Insta-1.2.0.apk** dosyasını açıp kurulumu onayla. Android izin isterse dosyayı açtığın uygulamaya yükleme izni ver. Önceki X2Insta sürümün yüklüyse **Güncelle** seçeneğini kullan. Bu APK test imzasıyla hazırlanmıştır.
 
-## Veriler ve sınırlar
+## X’ten hızlı paylaşım
 
-- Uygulama yalnızca INTERNET iznini ister. Panoyu sadece yapıştırma düğmesine dokunulduğunda okur.
-- t.co kısa bağlantılarını çözer. Gönderi kimliğini herkese açık FxTwitter hizmetine iletir. Avatarlar ve medya X’in medya sunucularından indirilir. [FxTwitter API](https://github.com/FixTweet/FxTwitter/wiki/API) erişimi veya yanıt yapısı değişirse içe aktarma etkilenebilir. Korumalı veya silinmiş gönderiler desteklenmez.
-- Ana gönderide MP4 yoksa alıntıdaki MP4’ü seçer. Birden fazla video varsa uygun en yüksek bit hızlı tek MP4 kullanılır. Video yoksa aynı gönderiden en fazla dört fotoğraf yerleştirilir. Tek video için indirme sınırı 1 GiB, her resim için 24 MiB.
-- 1080×1920 kartta alıntı en fazla dört satırdır. Olağanüstü uzun ana metin alana sığmadığında üç noktayla kısalır ve önizlemede uyarı çıkar. İndirilemeyen avatar yerine baş harf görünür.
-- Media3 Transformer cihazın kodeklerini kullanır. H.264 video ve kaynakta ses varsa AAC ses hedeflenir. Kodlama süresi ve donanım desteği telefona bağlıdır.
-- Sadece seçilen çıktı için geçici okuma izni verilir. İndirmeler ve videolar uygulamanın özel önbelleğinde kalır. 24 saati aşan dosyalar bir sonraki açılışta silinir. Kendi paylaşma hakkın olan içerikleri kullan.
+1. Herkese açık bir X gönderisinde **Paylaş** menüsünü açıp **X2Insta**’yı seç.
+2. Listeden hedefi seç. **Sadece bir kere** bu paylaşım için geçerlidir. **Her zaman** sonraki paylaşımlarda aynı hedefi açar.
+3. Video hazırlanırken pencereyi açık tut. Son adımı seçtiğin uygulamada tamamla.
 
+| Hedef | Hazırlanan video | Son adım |
+| --- | --- | --- |
+| Instagram Hikâyeler | İlk 60 saniye | Hikâyeyi düzenle ve paylaş. |
+| Instagram Mesajlar, Akış veya Reels | Tam video | Alıcıyı veya paylaşım ayarlarını seç. |
+| WhatsApp | Tam video | Kişiyi veya grubu seçip gönderimi onayla. |
+| TikTok | Tam video | Videoyu düzenle ve yayın ayarlarını seç. |
 
+Hızlı paylaşım siyah temayı kullanır. **Her zaman** seçimini kaldırmak için X2Insta’yı açıp sağ üstteki **?** simgesine dokun ve **Hızlı seçimi sıfırla**’yı seç.
+
+## Önizleme ve düzenleme
+
+Hızlı menüde **Önizle ve düzenle**’ye dokun veya gönderi bağlantısını kopyalayıp X2Insta’da **Link yapıştır**’ı seç. Siyah, Koyu ve Açık temalar arasından seçim yap. Süre düğmeleri sessiz önizlemeyi değiştirir. Çıktının süresini paylaşım hedefi belirler.
+
+Editörde Instagram Story ve DM düğmelerinin altında **WhatsApp** ile **TikTok** bulunur. Seçtiğin uygulama videoyu açamazsa Android paylaşım menüsünden başka bir hedef seçebilirsin. WhatsApp kullanılamıyorsa uygulama önce WhatsApp Business’ı dener.
+
+## Sık sorulanlar
+
+- **Gönderi açılmıyor.** Bağlantıyı ve internet erişimini kontrol et. Gizli veya silinmiş gönderiler desteklenmez.
+- **Gönderide video yok.** X2Insta önce alıntıdaki videoyu arar. Video bulamazsa metin veya fotoğraflardan 5 saniyelik video hazırlar.
+- **Metnin tamamı görünmüyor.** Alıntı en fazla dört satırdır. Çok uzun ana metin kısaltıldığında önizlemede uyarı görünür.
+- **Video hedef uygulamada açılmıyor.** Uygulama sürümüne göre kabul edilen dosya boyutu, süre ve paylaşım seçenekleri değişebilir. X2Insta’ya dönüp başka bir hedef seçebilirsin.
+
+## Gizlilik
+
+X2Insta yalnızca internet izni ister. Panoyu **Link yapıştır**’a dokunduğunda okur. Gönderi kimliği, herkese açık içeriği almak için FxTwitter’a iletilir. Medya X’ten indirilir. Video telefonda hazırlanır ve seçilen hedefe dosya için geçici okuma izni verilir. 24 saatten eski önbellek dosyaları sonraki açılışta temizlenir.
+
+Yalnızca paylaşma hakkına sahip olduğun içerikleri kullan. X2Insta bağımsız bir uygulamadır.
+
+© 2026 X2Insta. **Tüm hakları saklıdır.** Üçüncü taraf bileşenlerin kendi lisansları geçerlidir.
