@@ -1,8 +1,8 @@
-# X2Insta 1.3.0
+# X2Insta 1.3.1
 
 X gönderilerini ve herkese açık YouTube videolarını, Shorts, Instagram Reels ve TikTok videolarını dikey MP4 olarak hazırla. Başlık veya açıklama ve hesap bilgisi varsa karta eklenir.
 
-[**ARM64 APK indir**](https://github.com/aicommands79-debug/X2Insta/releases/download/v1.3.0/X2Insta-1.3.0-arm64.apk) · [**Evrensel APK indir**](https://github.com/aicommands79-debug/X2Insta/releases/download/v1.3.0/X2Insta-1.3.0.apk) · [Sürümler](https://github.com/aicommands79-debug/X2Insta/releases)
+[**ARM64 APK indir**](https://github.com/aicommands79-debug/X2Insta/releases/download/v1.3.1/X2Insta-1.3.1-arm64.apk) · [**Evrensel APK indir**](https://github.com/aicommands79-debug/X2Insta/releases/download/v1.3.1/X2Insta-1.3.1.apk) · [Sürümler](https://github.com/aicommands79-debug/X2Insta/releases)
 
 ## Kurulum ve kullanım
 
